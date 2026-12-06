@@ -4,7 +4,7 @@ Anarchy is an early-user simulation product. We train bots with realistic mock d
 
 Example: a startup needs 500 signups. They spin up 300 trained bots while real users who sign up complete the remaining 200 to hit the goal.
 
-**Live API:** `https://anarchy.zeabur.app` — open, no keys.
+**Live API:** `https://anarchy.pxxl.pro` — open, no keys.
 
 ## Quickstart for agents (any framework)
 
@@ -12,7 +12,7 @@ Give your agent this repo as a skill/reference, or call directly:
 
 ```sh
 # Get trained bots (max 50 per request)
-curl -X POST https://anarchy.zeabur.app/v1/bots \
+curl -X POST https://anarchy.pxxl.pro/v1/bots \
   -H "Content-Type: application/json" \
   -d '{"count": 25, "schedule": "@every 2h", "jitter_seconds": 600}'
 ```
@@ -162,7 +162,7 @@ anarchy/
 ├── migrations/              # 0001 init, 0002 age, 0003 schedules/tasks, 0004 npc
 ├── functions/               # Identity/character JSON, bulk data, exports
 ├── docs/                    # api.md, onboarding.md
-├── Dockerfile               # Builds cmd/api (Zeabur/any container host)
+├── Dockerfile               # Builds cmd/api (Pxxl/any container host)
 ├── docker-compose.yml       # Local Postgres
 ├── go.mod
 └── README.md
